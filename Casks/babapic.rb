@@ -1,6 +1,6 @@
 cask "babapic" do
-  version "1.1.6,27"
-  sha256 "55bb743f2fdc9eb6baa56d2031e2a2ee28433c9e268f1d05a701b14e7ed5d91a"
+  version "1.2.0,28"
+  sha256 "934e673eb32070afe167b52f794c8b7559c66ee634cd9c25148d3af9dee439f4"
 
   url "https://www.babapic.cc/downloads/BabaPic.dmg?build=#{version.csv.second}"
   name "BabaPic"
